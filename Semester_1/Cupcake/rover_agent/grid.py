@@ -1,9 +1,15 @@
 from .models import StepRecord, ActionType
 from random import randint
 import numpy as np
+from dotenv import load_dotenv
+import os
+
+load_dotenv(".env")
 
 # This variable will decide the max obstacles created in the grid
-MAX_OBSTACLES = 5
+
+MAX_OBSTACLES = int(os.getenv("MAX_OBSTACLES", 5)) 
+
 
 # This class is the main environment object for the whole project
 class Grid:

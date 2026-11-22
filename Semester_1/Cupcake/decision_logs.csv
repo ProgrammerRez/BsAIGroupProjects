@@ -1,0 +1,11 @@
+,step,pos,direction,goal_distance,goal_reached,action,rule_id,reason
+0,1,"(0, 0)",E,8,False,TURN,R2,"Path Ahead for Forward Cell (0, 1) is blocked, turining to open route"
+1,2,"(1, 0)",E,7,False,MOVE,R4,Forward Cell is Closer to Goal. Moving There..
+2,3,"(2, 0)",E,6,False,MOVE,R4,Forward Cell is Closer to Goal. Moving There..
+3,4,"(3, 0)",E,5,False,MOVE,R4,Forward Cell is Closer to Goal. Moving There..
+4,5,"(4, 0)",E,4,False,MOVE,R4,Forward Cell is Closer to Goal. Moving There..
+5,6,"(4, 0)",S,4,False,TURN,R2,"Path Ahead for Forward Cell (5, 0) is blocked, turining to open route"
+6,7,"(4, 1)",S,3,False,MOVE,R4,Forward Cell is Closer to Goal. Moving There..
+7,8,"(4, 2)",S,2,False,MOVE,R4,Forward Cell is Closer to Goal. Moving There..
+8,9,"(4, 3)",S,1,False,MOVE,R4,Forward Cell is Closer to Goal. Moving There..
+9,10,"(4, 4)",S,0,True,MOVE,R4,Forward Cell is Closer to Goal. Moving There..

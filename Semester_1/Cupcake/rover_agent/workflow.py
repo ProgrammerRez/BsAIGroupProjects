@@ -1,5 +1,6 @@
 from typing import Literal
 from .models import RoverState
+from logger.logger import agent_logger as log
 from langgraph.graph import StateGraph, END, START
 from .grid import Grid
 
@@ -12,7 +13,7 @@ def build_rover_agent(env: Grid):
     def percieve_node(state: RoverState) -> dict:
         """This node percieves the surroundings and updates the state accordingly"""
         try:
-            # log.info("Percieving Environment and Surroundings")
+            log.info("Percieving Environment and Surroundings")
             
             # Percieving the Situation First
             env.current_coordinates = state["pos"]
@@ -33,13 +34,13 @@ def build_rover_agent(env: Grid):
                 "goal_reached": state["pos"] == state["goal_pos"]
             }
         except Exception as e:
-            # log.error(f"Perception Error: {e}")
+            log.error(f"Perception Error: {e}")
             raise ValueError(f"Perception Error: {e}")
 
     def reason_node(state: RoverState) -> dict:
         """This node will be the reasoning step of the workflow"""
         try:
-            # log.info("Reasoning Probable Response")
+            log.info("Reasoning Probable Response")
             action, reason_id, reason = env.rule_based_routing()
             return{
                 "action": action,
@@ -47,13 +48,13 @@ def build_rover_agent(env: Grid):
                 "reason": reason
             }
         except Exception as e:
-            # log.error(f"Reasoning Error: {e}")
+            log.error(f"Reasoning Error: {e}")
             raise ValueError(f"Reasoning Error: {e}")
     
     def act_and_log_node(state: RoverState) -> dict:
-        """This node will be the act and log center of the workflow"""
+        # """This node will be the act and log center of the workflow"""
         try:
-            # log.info("Acting and Logging Actions")
+            log.info("Acting and Logging Actions")
         
             # First loading the variables for change if there
             next_step = state["step"] + 1
@@ -109,7 +110,7 @@ def build_rover_agent(env: Grid):
                 "decision_log": [*state["decision_log"], entry]
             }
         except Exception as e:
-            # log.error(f"Action and Logging Error: {e}")
+            log.error(f"Action and Logging Error: {e}")
             raise ValueError(f"Action and Logging Error: {e}")
 
     def should_continue(state: RoverState) -> Literal["continue", "end"]:

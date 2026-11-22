@@ -1,0 +1,5 @@
+sensor_id,subsystem,unit,min_safe,max_safe
+SENS-TEMP-01,Thermal,C,-32.1,57.4
+SENS-VOLT-02,Power,V,23.33,30.64
+SENS-PRES-03,Propulsion,kPa,91.0,252.3
+SENS-RAD-04,Radiation,mSv/h,0.0,4.425

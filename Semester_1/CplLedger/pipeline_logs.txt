@@ -1,0 +1,20 @@
+Rover Agent Logs -- 2026-11-22 16:41:17,069 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:41:17,069 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:41:36,826 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:41:36,827 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:42:04,184 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:42:04,185 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:42:58,301 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:42:58,301 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:43:48,505 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:43:48,505 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:44:26,708 - pipeline_logger - ERROR - INGESTION ERROR: unsupported operand type(s) for +: 'PosixPath' and 'str'
+Rover Agent Logs -- 2026-11-22 16:44:42,962 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:44:42,962 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:44:55,302 - pipeline_logger - ERROR - INGESTION ERROR: [Errno 2] No such file or directory: 'data/rawsensors_metadata.csv'
+Rover Agent Logs -- 2026-11-22 16:45:08,228 - pipeline_logger - INFO - Ingested 403 telemetry and 4 sensor rows of data
+Rover Agent Logs -- 2026-11-22 16:45:08,229 - pipeline_logger - ERROR - Validation Error: Data Ingestion Has Not Occurred
+Rover Agent Logs -- 2026-11-22 16:45:25,914 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:45:25,914 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:46:04,991 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-22 16:46:04,991 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist

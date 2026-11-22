@@ -20,12 +20,14 @@
 
         "file":{
             "class": "logging.FileHandler",
-            "formatter": "default"
+            "formatter": "default",
+            "filename": "logs.txt"
         },
 
         "rover_file":{
             "class":"logging.FileHandler",
-            "formatter": "rover_agent_logs"
+            "formatter": "rover_agent_logs",
+            "filename": "rover_logs.txt"
         }
     },
 
