@@ -1,20 +1,87 @@
-Rover Agent Logs -- 2026-11-22 16:41:17,069 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:41:17,069 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:41:36,826 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:41:36,827 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:42:04,184 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:42:04,185 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:42:58,301 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:42:58,301 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:43:48,505 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:43:48,505 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:44:26,708 - pipeline_logger - ERROR - INGESTION ERROR: unsupported operand type(s) for +: 'PosixPath' and 'str'
-Rover Agent Logs -- 2026-11-22 16:44:42,962 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:44:42,962 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:44:55,302 - pipeline_logger - ERROR - INGESTION ERROR: [Errno 2] No such file or directory: 'data/rawsensors_metadata.csv'
-Rover Agent Logs -- 2026-11-22 16:45:08,228 - pipeline_logger - INFO - Ingested 403 telemetry and 4 sensor rows of data
-Rover Agent Logs -- 2026-11-22 16:45:08,229 - pipeline_logger - ERROR - Validation Error: Data Ingestion Has Not Occurred
-Rover Agent Logs -- 2026-11-22 16:45:25,914 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:45:25,914 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:46:04,991 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
-Rover Agent Logs -- 2026-11-22 16:46:04,991 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
+Rover Agent Logs -- 2026-11-23 11:44:34,291 - pipeline_logger - INFO - Ingested 402 telemetry and 4 sensor rows of data
+Rover Agent Logs -- 2026-11-23 11:44:34,291 - pipeline_logger - ERROR - Validation Error: Data Ingestion Has Not Occurred
+Rover Agent Logs -- 2026-11-23 11:45:36,652 - pipeline_logger - INFO - Ingested 406 telemetry and 4 sensor rows of data
+Rover Agent Logs -- 2026-11-23 11:45:36,652 - pipeline_logger - ERROR - Validation Error: Data Ingestion Has Not Occurred
+Rover Agent Logs -- 2026-11-23 11:46:21,458 - pipeline_logger - INFO - Ingested 406 telemetry and 4 sensor rows of data
+Rover Agent Logs -- 2026-11-23 11:46:21,458 - pipeline_logger - ERROR - Validation Error: Data Ingestion Has Not Occurred
+Rover Agent Logs -- 2026-11-23 11:47:14,761 - pipeline_logger - ERROR - INGESTION ERROR: 'ETLPipeline' object has no attribute 'telemetery_df'
+Rover Agent Logs -- 2026-11-23 11:47:25,228 - pipeline_logger - INFO - Ingested 406 telemetry and 4 sensor rows of data
+Rover Agent Logs -- 2026-11-23 11:47:25,228 - pipeline_logger - INFO - Validating Data....
+Rover Agent Logs -- 2026-11-23 11:47:25,248 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Rover Agent Logs -- 2026-11-23 11:47:25,254 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:47:25,256 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Rover Agent Logs -- 2026-11-23 11:47:25,258 - pipeline_logger - ERROR - Validation Error: 'numeric_value'
+Rover Agent Logs -- 2026-11-23 11:48:54,125 - pipeline_logger - INFO - Ingested 402 telemetry and 4 sensor rows of data
+Rover Agent Logs -- 2026-11-23 11:48:54,126 - pipeline_logger - INFO - Validating Data....
+Rover Agent Logs -- 2026-11-23 11:48:54,131 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Rover Agent Logs -- 2026-11-23 11:48:54,134 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:48:54,136 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Rover Agent Logs -- 2026-11-23 11:48:54,138 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:48:54,143 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:48:54,147 - pipeline_logger - ERROR - Validation Error: bad operand type for unary ~: 'str'
+Rover Agent Logs -- 2026-11-23 11:51:23,618 - pipeline_logger - INFO - Ingested 406 telemetry and 4 sensor rows of data
+Rover Agent Logs -- 2026-11-23 11:51:23,618 - pipeline_logger - INFO - Validating Data....
+Rover Agent Logs -- 2026-11-23 11:51:23,623 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Rover Agent Logs -- 2026-11-23 11:51:23,628 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:51:23,630 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Rover Agent Logs -- 2026-11-23 11:51:23,632 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:51:23,639 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:51:23,639 - pipeline_logger - WARNING - Dataframe is Empty
+Rover Agent Logs -- 2026-11-23 11:51:23,691 - pipeline_logger - ERROR - Validation Error: 'ETLPipeline' object has no attribute 'valid_df'
+Rover Agent Logs -- 2026-11-23 11:51:49,225 - pipeline_logger - INFO - Ingested 403 telemetry and 4 sensor rows of data
+Rover Agent Logs -- 2026-11-23 11:51:49,225 - pipeline_logger - INFO - Validating Data....
+Rover Agent Logs -- 2026-11-23 11:51:49,231 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Rover Agent Logs -- 2026-11-23 11:51:49,236 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:51:49,238 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Rover Agent Logs -- 2026-11-23 11:51:49,241 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:51:49,247 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:51:49,248 - pipeline_logger - WARNING - Dataframe is Empty
+Rover Agent Logs -- 2026-11-23 11:51:49,276 - pipeline_logger - INFO - Validation complete: 347 rows passed validation, 56 failed rows recorded
+Rover Agent Logs -- 2026-11-23 11:52:14,933 - pipeline_logger - INFO - Ingested 404 telemetry and 4 sensor rows of data
+Rover Agent Logs -- 2026-11-23 11:52:14,933 - pipeline_logger - INFO - Validating Data....
+Rover Agent Logs -- 2026-11-23 11:52:14,938 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Rover Agent Logs -- 2026-11-23 11:52:14,941 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:52:14,943 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Rover Agent Logs -- 2026-11-23 11:52:14,945 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:52:14,950 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Rover Agent Logs -- 2026-11-23 11:52:14,950 - pipeline_logger - WARNING - Dataframe is Empty
+Rover Agent Logs -- 2026-11-23 11:52:14,977 - pipeline_logger - INFO - Validation complete: 359 rows passed validation, 45 failed rows recorded
+Rover Agent Logs -- 2026-11-23 11:52:14,977 - pipeline_logger - INFO - Transforming Data
+Rover Agent Logs -- 2026-11-23 11:52:14,977 - pipeline_logger - ERROR - Transformation Error: The truth value of a DataFrame is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+Pipeline Logs -- 2026-11-23 11:56:02,720 - pipeline_logger - INFO - Ingested 403 telemetry and 4 sensor rows of data
+Pipeline Logs -- 2026-11-23 11:56:02,721 - pipeline_logger - INFO - Validating Data....
+Pipeline Logs -- 2026-11-23 11:56:02,728 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Pipeline Logs -- 2026-11-23 11:56:02,733 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-23 11:56:02,735 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Pipeline Logs -- 2026-11-23 11:56:02,738 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-23 11:56:02,744 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-23 11:56:02,745 - pipeline_logger - WARNING - Dataframe is Empty
+Pipeline Logs -- 2026-11-23 11:56:02,775 - pipeline_logger - INFO - Validation complete: 368 rows passed validation, 35 failed rows recorded
+Pipeline Logs -- 2026-11-23 11:56:02,775 - pipeline_logger - INFO - Transforming Data
+Pipeline Logs -- 2026-11-23 11:56:02,776 - pipeline_logger - ERROR - Transformation Error: The truth value of a DataFrame is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+Pipeline Logs -- 2026-11-23 11:59:26,382 - pipeline_logger - INFO - Ingested 406 telemetry and 4 sensor rows of data
+Pipeline Logs -- 2026-11-23 11:59:26,382 - pipeline_logger - INFO - Validating Data....
+Pipeline Logs -- 2026-11-23 11:59:26,388 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Pipeline Logs -- 2026-11-23 11:59:26,392 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-23 11:59:26,394 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Pipeline Logs -- 2026-11-23 11:59:26,396 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-23 11:59:26,401 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-23 11:59:26,401 - pipeline_logger - WARNING - Dataframe is Empty
+Pipeline Logs -- 2026-11-23 11:59:26,431 - pipeline_logger - INFO - Validation complete: 355 rows passed validation, 51 failed rows recorded
+Pipeline Logs -- 2026-11-23 11:59:26,432 - pipeline_logger - INFO - Transforming Data
+Pipeline Logs -- 2026-11-23 11:59:26,432 - pipeline_logger - INFO - Handling Duplicated Values
+Pipeline Logs -- 2026-11-23 11:59:26,440 - pipeline_logger - ERROR - Transformation Error: 'ETLPipeline' object has no attribute 'valid_df'
+Pipeline Logs -- 2026-11-23 11:59:52,845 - pipeline_logger - INFO - Ingested 404 telemetry and 4 sensor rows of data
+Pipeline Logs -- 2026-11-23 11:59:52,845 - pipeline_logger - INFO - Validating Data....
+Pipeline Logs -- 2026-11-23 11:59:52,852 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Pipeline Logs -- 2026-11-23 11:59:52,856 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-23 11:59:52,858 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Pipeline Logs -- 2026-11-23 11:59:52,860 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-23 11:59:52,866 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-23 11:59:52,866 - pipeline_logger - WARNING - Dataframe is Empty
+Pipeline Logs -- 2026-11-23 11:59:52,897 - pipeline_logger - INFO - Validation complete: 342 rows passed validation, 62 failed rows recorded
+Pipeline Logs -- 2026-11-23 11:59:52,897 - pipeline_logger - INFO - Transforming Data
+Pipeline Logs -- 2026-11-23 11:59:52,897 - pipeline_logger - INFO - Handling Duplicated Values
+Pipeline Logs -- 2026-11-23 11:59:52,935 - pipeline_logger - WARNING - Reconciliation mismatch: raw=404 vs computed=405 (accepted=339, rejected=62, dups=4, overlap=0)
+Pipeline Logs -- 2026-11-23 11:59:52,936 - pipeline_logger - INFO - Transform & reconciliation summary: {'raw_rows': 404, 'accepted_rows': 339, 'rejected_rows': 62, 'duplicates_removed': 4, 'overlap': 0, 'normal_rows': 293, 'breach_rows': 46}
+Pipeline Logs -- 2026-11-23 11:59:53,056 - pipeline_logger - INFO - Stored outputs to data/curated and SQLite database data/curated/telemetry.db

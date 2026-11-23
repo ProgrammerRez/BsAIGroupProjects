@@ -9,5 +9,8 @@ if __name__ == "__main__":
     generate_telemetry_data(num_readings=arg.rows, seed=arg.seed)
     
     pipeline = ETLPipeline()
-    print(pipeline.run())
+    print(pipeline.run(
+        sensor_path="./data/raw/sensors_metadata.csv",
+        telemetry_path="./data/raw/telemetry_readings.csv"
+    ))
 

@@ -16,7 +16,6 @@ This file is suppossed to encompass the whole working pipeline with the followin
 4. Store - Write the clean data to a sqlite db
 """
 
-from logging import error
 from logger.logger import pipeline_logger as log
 from pathlib import Path
 import pandas as pd
@@ -43,31 +42,23 @@ class ETLPipeline:
         self.rejected_data: pd.DataFrame = pd.DataFrame()
 
 
-    def ingest_data(self, path: str | Path) -> tuple[pd.DataFrame, pd.DataFrame]:
+    def ingest_data(self, sensor_path: str, telemetry_path: str) -> tuple[pd.DataFrame, pd.DataFrame]:
         """This function will ingest the provided synthetic data from provided path""" 
         try:
-
-            # Creating Paths
-            base_path = Path(path)
-            sensor_path = Path(path + SENSOR_DATA)
-            telemetry_path = Path(path + TELEMETRY_DATA)
-
-            # First Verifying if Path Exists
-            if not base_path.exists() or not base_path.is_dir():
-                log.error("INGESTION ERROR: Path doesn't exist")
-                raise FileNotFoundError("INGESTION ERROR: Path doesn't exist")
+            s_path = Path(sensor_path).resolve()
+            t_path = Path(telemetry_path).resolve()
             
-            if not sensor_path.exists() or not telemetry_path.is_dir():
+            if not s_path.is_file() or not t_path.is_file():
                 log.error("INGESTION ERROR: File Paths don't exist")
                 raise FileNotFoundError("INGESTION ERROR: File Paths don't exist")
             
 
             # Then loading the data
-            self.sensor_df = pd.read_csv(sensor_path)
-            self.telemetery_df = pd.read_csv(telemetry_path)
+            self.sensor_df: pd.DataFrame = pd.read_csv(s_path)
+            self.telemetry_df: pd.DataFrame = pd.read_csv(t_path, dtype=str, keep_default_na=False)
 
             log.info("Ingested %d telemetry and %d sensor rows of data",
-                    len(self.telemetery_df),
+                    len(self.telemetry_df),
                     len(self.sensor_df))
 
         except Exception as e:
@@ -138,8 +129,8 @@ class ETLPipeline:
             log.info("Validating Data Types in Required Columns")
 
             # Parse Numeric Value
-            df["numeric_values"] = pd.to_numeric(df["value"].str.strip(), errors="coerce")
-            bad_values = df["numeric_values"].isna() | (~np.isfinite(df["numeric_value"]))
+            df["numeric_value"] = pd.to_numeric(df["value"].str.strip(), errors="coerce")
+            bad_values = df["numeric_value"].isna() | (~np.isfinite(df["numeric_value"]))
             self._append_rejected_rows(df[bad_values], reason="R1_INVALID_NUMERIC_VALUE")
             df = df[~bad_values].copy()
 
@@ -147,7 +138,7 @@ class ETLPipeline:
             # Parse Datatime TimeStamp
             df["parsed_timestamp"] = pd.to_datetime(df["timestamp"].str.strip(), format="ISO8601", utc=True, errors="coerce")
             bad_ts = df["parsed_timestamp"].isna()
-            self._append_rejected_rows(bad_ts, "R2_INVALID_TIMESTAMP_VALUE")
+            self._append_rejected_rows(df[bad_ts], "R2_INVALID_TIMESTAMP_VALUE")
             df = df[~bad_ts].copy()
 
             # Checking Sensor ID's and Value Checks
@@ -169,7 +160,7 @@ class ETLPipeline:
                 # Verifying Subsystem Value Range
                 meta = sensor_lookup[sid]
                 sybsystem = str(meta.get("subsystem", ""))
-                val = float(row["numeric_values"])
+                val = float(row["numeric_value"])
 
                 if sybsystem not in NON_NEGATIVE_SUBSYSTEMS and val < 0.0:
                     invalid_row_mask.loc[i] = True
@@ -187,28 +178,32 @@ class ETLPipeline:
             # Logging Final Result
             log.info(
             "Validation complete: %d rows passed validation, %d failed rows recorded",
-            len(self.valid_df),
+            len(self.valid_data),
             len(self.rejected_data),
                 )
 
             # Returning Final Result
-            return self.valid_df
+            return self.valid_data
 
         except Exception as e:
             log.error(f"Validation Error: {e}")
             raise ValueError(f"Validation Error: {e}")
 
 
-    def trasnform_data(self):
+    def transform_data(self):
         """This function does the transformation step"""
         try:
             log.info("Transforming Data")
 
             # First Checking for Previous Steps
-            if not self.telemetry_df or not self.sensor_df or not self.valid_data:
+            if self.telemetry_df is None or self.sensor_df is None or self.valid_data is None:
                 log.error("Ingestion and Data Validation Required Before Transformation")
                 raise RuntimeError("Ingestion and Data Validation Required Before Transformation")
 
+            if self.valid_data.empty:
+                log.warning("No valid rows available to transform.")
+                return pd.DataFrame()
+            
             raw_rows = len(self.telemetry_df)
 
             # First Handling Duplicated Values
@@ -227,7 +222,7 @@ class ETLPipeline:
             dupe_raw_indices = set(self.telemetry_df.index[raw_dupe_mask].astype(int))
             overlap = len(rejected_raw_indices.intersection(dupe_raw_indices))
             # Deduplicate valid rows on reading_id
-            dedup_valid = self.valid_df.copy()
+            dedup_valid = self.valid_data.copy()
             dedup_valid["clean_reading_id"] = dedup_valid["reading_id"].str.strip()
             dedup_valid = dedup_valid.drop_duplicates(subset=["clean_reading_id"], keep="first")
 
@@ -347,9 +342,9 @@ class ETLPipeline:
         log.info("Stored outputs to %s and SQLite database %s", out_dir, db_path)
         return db_path
 
-    def run(self, raw_dir: str | Path = "./data/raw/", curated_dir: str | Path = "data/curated") -> dict[str, int]:
+    def run(self, sensor_path: str, telemetry_path: str, curated_dir: str | Path = "data/curated") -> dict[str, int]:
         """Execute the full pipeline end-to-end."""
-        self.ingest_data(raw_dir)
+        self.ingest_data(sensor_path, telemetry_path)
         self.validate_data()
         self.transform_data()
         self.store_data(curated_dir=curated_dir)

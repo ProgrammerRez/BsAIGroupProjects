@@ -8,7 +8,7 @@
         },
     
     "pipeline_logs": {
-            "format": "Rover Agent Logs -- %(asctime)s - %(name)s - %(levelname)s - %(message)s"
+            "format": "Pipeline Logs -- %(asctime)s - %(name)s - %(levelname)s - %(message)s"
         }   
     },
 
