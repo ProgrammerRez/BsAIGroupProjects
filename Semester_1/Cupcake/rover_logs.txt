@@ -310,3 +310,834 @@ Rover Agent Logs -- 2026-11-21 12:20:27,155 - rover_agent_logger - INFO - Acting
 Rover Agent Logs -- 2026-11-21 12:20:27,156 - rover_agent_logger - INFO - Percieving Environment and Surroundings
 Rover Agent Logs -- 2026-11-21 12:20:27,156 - rover_agent_logger - INFO - Reasoning Probable Response
 Rover Agent Logs -- 2026-11-21 12:20:27,157 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,074 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,076 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,078 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,080 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,083 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,085 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,087 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,089 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,090 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,092 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,094 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,096 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,098 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,100 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,102 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,104 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,106 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,108 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,111 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,113 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,115 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,117 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,119 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,121 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,123 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,125 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,127 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,129 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,131 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,133 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,136 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,138 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,140 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,142 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,144 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,146 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,148 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,150 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,152 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,154 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,156 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,157 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,159 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,161 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,162 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,165 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,166 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,168 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,170 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,172 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,174 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,176 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,177 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,179 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,181 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,183 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,184 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,187 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,189 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,191 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,193 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,195 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,197 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,199 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,201 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,203 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,205 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,206 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,208 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,210 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,211 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,213 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,215 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,216 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,218 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,236 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,238 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,239 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,240 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,241 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,242 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,244 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,245 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,246 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,247 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,248 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,249 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,258 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,260 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,261 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,262 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,263 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,263 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,265 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,266 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,267 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,274 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,276 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,277 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,278 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,279 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,279 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,280 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,281 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,282 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,283 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,284 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,285 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,286 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,287 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,287 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,288 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,289 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,289 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,291 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,292 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,293 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,294 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,294 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,295 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,296 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,297 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,298 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,299 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,299 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,300 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,301 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,302 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,303 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,310 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,311 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,312 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,313 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,314 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,315 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,323 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,324 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,325 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,332 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,334 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,334 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,335 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,336 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,337 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,338 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,338 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,339 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:07:01,342 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:07:01,343 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:07:01,343 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,310 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,310 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,311 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,312 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,312 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,313 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,314 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,314 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,315 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,316 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,316 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,317 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,318 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,318 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,319 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,319 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,320 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,321 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,321 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,322 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,323 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,324 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,324 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,325 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,326 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,326 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,327 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,327 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,328 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,328 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,329 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,330 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,330 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,331 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,331 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,332 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,332 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,333 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,333 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,334 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,335 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,335 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,336 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,336 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,337 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,338 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,338 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,339 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,339 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,340 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,340 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,341 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,341 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,342 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,343 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,343 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,344 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,345 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,345 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,346 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,347 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,347 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,348 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,349 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,349 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,350 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,350 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,351 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,352 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,352 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,353 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,353 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,354 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,354 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,355 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,368 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,369 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,369 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,370 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,371 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,372 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,373 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,373 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,374 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,375 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,375 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,376 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,377 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,377 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,378 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,380 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,381 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,382 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,383 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,384 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,384 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,385 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,386 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,386 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,387 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,388 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,388 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,389 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,390 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,391 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,397 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,398 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,399 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,399 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,400 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,401 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,401 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,402 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,403 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,404 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,404 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,405 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,406 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,406 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,407 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,408 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,408 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,409 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,416 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,417 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,418 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,419 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,419 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,420 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,421 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,421 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,422 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,423 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,423 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,424 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,425 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,425 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,426 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,428 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,429 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,430 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,431 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,431 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,432 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,433 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,433 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,434 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,435 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,435 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,436 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,444 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,445 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,446 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,447 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,448 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,448 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,455 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,456 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,457 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,464 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,465 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,466 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,467 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,467 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,468 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,469 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,470 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,470 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,471 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,472 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,473 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,474 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,474 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,475 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,476 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,476 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,477 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,479 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,480 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,480 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,481 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,482 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,483 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,483 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,484 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,485 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,485 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,486 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,487 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:21,489 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:21,489 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:21,490 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,816 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,817 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,818 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,819 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,819 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,820 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,821 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,822 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,823 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,824 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,825 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,826 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,827 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,827 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,828 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,829 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,830 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,831 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,831 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,832 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,833 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,833 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,834 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,835 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,835 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,836 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,837 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,837 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,838 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,840 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,841 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,842 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,842 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,843 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,844 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,845 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,846 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,846 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,847 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,848 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,849 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,850 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,851 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,851 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,852 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,853 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,854 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,855 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,856 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,857 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,858 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,859 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,860 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,860 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,861 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,862 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,863 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,864 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,865 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,866 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,866 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,867 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,868 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,869 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,869 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,870 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,871 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,872 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,873 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,875 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,876 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,877 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,878 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,879 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,880 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,894 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,895 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,896 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,897 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,898 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,899 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,900 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,901 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,902 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,903 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,904 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,905 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,907 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,908 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,909 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,920 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,922 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,923 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,925 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,926 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,927 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,928 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,929 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,930 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,931 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,932 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,933 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,934 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,935 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,936 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,937 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,937 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,938 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,948 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,949 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,950 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,951 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,951 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,952 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,953 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,954 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,954 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,955 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,956 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,957 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,958 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,959 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,960 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,961 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,962 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,963 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,964 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,965 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,966 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,967 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,968 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,968 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,969 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,970 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,971 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,971 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,972 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,973 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,974 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,975 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,976 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,977 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,978 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,978 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,979 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,980 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,981 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,981 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,982 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,983 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,983 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,984 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,985 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,985 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,986 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,987 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,987 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,988 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,989 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,990 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,990 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,991 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,992 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,993 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,994 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:37,994 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:37,995 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:37,996 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,002 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,002 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,003 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,005 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,006 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,007 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,014 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,015 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,016 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,022 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,023 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,024 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,025 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,025 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,026 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,027 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,027 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,028 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,029 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,030 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,031 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,032 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,033 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,033 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,034 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,035 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,036 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,037 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,037 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,038 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,039 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,040 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,041 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,041 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,042 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,043 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,044 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,044 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,045 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,046 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,047 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,047 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,048 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,049 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,050 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,050 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,051 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,052 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:08:38,053 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:08:38,054 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:08:38,054 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,456 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,457 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,458 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,458 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,459 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,459 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,460 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,461 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,461 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,462 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,462 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,463 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,464 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,464 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,465 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,465 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,466 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,466 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,467 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,468 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,468 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,469 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,470 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,470 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,471 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,472 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,472 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,473 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,473 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,474 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,475 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,475 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,476 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,477 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,477 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,478 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,479 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,479 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,480 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,480 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,481 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,481 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,482 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,483 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,483 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,490 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,490 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,491 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,492 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,492 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,493 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,494 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,494 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,495 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,496 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,496 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,497 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,497 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,498 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,499 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,499 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,500 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,500 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,501 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,502 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,503 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,503 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,504 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,505 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,505 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,506 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,507 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,507 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,508 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,509 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,514 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,515 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,516 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,517 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,517 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,518 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,519 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,520 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,520 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,521 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,522 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,522 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,523 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,523 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,524 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,525 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,526 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,527 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,534 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,535 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,537 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,538 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,539 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,540 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,541 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,542 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,542 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,543 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,544 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,544 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,545 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,546 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,547 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,547 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,548 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,549 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,549 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,550 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,551 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,551 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,552 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,553 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,554 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,554 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,555 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,556 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,557 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,557 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,558 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,559 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,560 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,561 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,562 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,562 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,563 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,564 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,564 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,565 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,566 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,566 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,567 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,568 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,569 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,570 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,570 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,571 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,577 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,578 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,579 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,581 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,581 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,582 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,589 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,589 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,590 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,597 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,598 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,599 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,600 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,601 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,602 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,603 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,603 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,604 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,605 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,606 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,606 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,607 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,608 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,609 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,610 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,611 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,612 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,612 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,613 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,614 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,614 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,615 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,615 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,616 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,617 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,618 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,619 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,620 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,620 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,622 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,622 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,623 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,624 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,625 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,625 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,626 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,627 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,627 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,628 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,629 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,629 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,630 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,631 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,632 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,632 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,633 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,634 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,634 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,635 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,636 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,637 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,637 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,638 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,639 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,640 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,640 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,641 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,642 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,642 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,644 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,644 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,645 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,646 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,647 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,647 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,648 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,649 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,649 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,650 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,651 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,651 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,652 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,653 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,653 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,654 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,655 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,655 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,656 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,657 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,657 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,658 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,659 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,659 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,660 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,661 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,661 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,662 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,662 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,663 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,664 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,664 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,665 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,666 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,666 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,667 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,668 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,668 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,669 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,670 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,671 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,671 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,672 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,673 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,674 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,675 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,675 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,676 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,677 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,677 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,678 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,679 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,679 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,680 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,681 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,681 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,682 - rover_agent_logger - INFO - Acting and Logging Actions
+Rover Agent Logs -- 2026-11-25 22:09:19,683 - rover_agent_logger - INFO - Percieving Environment and Surroundings
+Rover Agent Logs -- 2026-11-25 22:09:19,684 - rover_agent_logger - INFO - Reasoning Probable Response
+Rover Agent Logs -- 2026-11-25 22:09:19,684 - rover_agent_logger - INFO - Acting and Logging Actions

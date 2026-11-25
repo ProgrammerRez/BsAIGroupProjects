@@ -25,3 +25,4 @@ except Exception as e:
 # Then making the loggers
 main_logger = logging.getLogger("main")
 agent_logger = logging.getLogger("rover_agent_logger")
+test_logger = logging.getLogger("tests_logger")

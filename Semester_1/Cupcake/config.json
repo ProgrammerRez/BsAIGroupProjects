@@ -9,7 +9,11 @@
     
     "rover_agent_logs": {
             "format": "Rover Agent Logs -- %(asctime)s - %(name)s - %(levelname)s - %(message)s"
-        }   
+        },
+    
+    "test_logs": {
+            "format": "Agent Test Logs -- %(asctime)s - %(name)s - %(levelname)s - %(message)s"
+    }
     },
 
     "handlers":{
@@ -28,6 +32,12 @@
             "class":"logging.FileHandler",
             "formatter": "rover_agent_logs",
             "filename": "rover_logs.txt"
+        },
+
+        "test_file":{
+            "class":"logging.FileHandler",
+            "formatter": "rover_agent_logs",
+            "filename": "test_logs.txt"
         }
     },
 
@@ -42,6 +52,12 @@
             "level": "INFO",
             "handlers": ["rover_file"],
             "propagate": true
+        },
+
+        "tests_logger":{
+            "level": "INFO",
+            "handlers": ["test_file"],
+            "propogate": true
         }
     }
 }

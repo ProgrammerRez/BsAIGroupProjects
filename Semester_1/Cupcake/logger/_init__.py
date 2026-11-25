@@ -1,1 +1,1 @@
-from .logger import main_logger, agent_logger
+from .logger import main_logger, agent_logger, test_logger
