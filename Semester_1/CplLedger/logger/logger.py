@@ -25,3 +25,4 @@ except Exception as e:
 # Then making the loggers
 main_logger = logging.getLogger("main")
 pipeline_logger = logging.getLogger("pipeline_logger")
+test_logger = logging.getLogger("tests_logger")

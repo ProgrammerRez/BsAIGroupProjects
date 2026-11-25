@@ -9,7 +9,11 @@
     
     "pipeline_logs": {
             "format": "Pipeline Logs -- %(asctime)s - %(name)s - %(levelname)s - %(message)s"
-        }   
+        },
+    
+    "test_logs":{
+        "format": "Test Logs -- %(asctime)s - %(name)s - %(levelname)s - %(message)s"
+    }
     },
 
     "handlers":{
@@ -28,6 +32,12 @@
             "class":"logging.FileHandler",
             "formatter": "pipeline_logs",
             "filename": "pipeline_logs.txt"
+        },
+
+        "test_file":{
+            "class": "logging.FileHandler",
+            "formatter": "test_logs",
+            "filename": "test_logs.txt"
         }
     },
 
@@ -42,6 +52,12 @@
             "level": "INFO",
             "handlers": ["pipeline_file"],
             "propagate": true
+        },
+    
+        "tests_logger":{
+            "level": "INFO",
+            "handlers": ["test_file"],
+            "propogate": true
         }
     }
 }

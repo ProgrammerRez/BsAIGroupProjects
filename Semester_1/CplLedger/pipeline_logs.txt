@@ -85,3 +85,59 @@ Pipeline Logs -- 2026-11-23 11:59:52,897 - pipeline_logger - INFO - Handling Dup
 Pipeline Logs -- 2026-11-23 11:59:52,935 - pipeline_logger - WARNING - Reconciliation mismatch: raw=404 vs computed=405 (accepted=339, rejected=62, dups=4, overlap=0)
 Pipeline Logs -- 2026-11-23 11:59:52,936 - pipeline_logger - INFO - Transform & reconciliation summary: {'raw_rows': 404, 'accepted_rows': 339, 'rejected_rows': 62, 'duplicates_removed': 4, 'overlap': 0, 'normal_rows': 293, 'breach_rows': 46}
 Pipeline Logs -- 2026-11-23 11:59:53,056 - pipeline_logger - INFO - Stored outputs to data/curated and SQLite database data/curated/telemetry.db
+Pipeline Logs -- 2026-11-25 19:54:13,700 - pipeline_logger - ERROR - INGESTION ERROR: File Paths don't exist
+Pipeline Logs -- 2026-11-25 19:54:13,700 - pipeline_logger - ERROR - INGESTION ERROR: INGESTION ERROR: File Paths don't exist
+Pipeline Logs -- 2026-11-25 19:54:13,710 - pipeline_logger - INFO - Ingested 1 telemetry and 3 sensor rows of data
+Pipeline Logs -- 2026-11-25 19:54:13,710 - pipeline_logger - INFO - Validating Data....
+Pipeline Logs -- 2026-11-25 19:54:13,728 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Pipeline Logs -- 2026-11-25 19:54:13,731 - pipeline_logger - WARNING - Column: value not found in df
+Pipeline Logs -- 2026-11-25 19:54:13,731 - pipeline_logger - ERROR - Validation Error: Column: value not found in df
+Pipeline Logs -- 2026-11-25 19:54:13,734 - pipeline_logger - INFO - Ingested 5 telemetry and 3 sensor rows of data
+Pipeline Logs -- 2026-11-25 19:54:13,734 - pipeline_logger - INFO - Validating Data....
+Pipeline Logs -- 2026-11-25 19:54:13,737 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Pipeline Logs -- 2026-11-25 19:54:13,741 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,742 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Pipeline Logs -- 2026-11-25 19:54:13,744 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,764 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,767 - pipeline_logger - INFO - Validation complete: 1 rows passed validation, 4 failed rows recorded
+Pipeline Logs -- 2026-11-25 19:54:13,770 - pipeline_logger - INFO - Ingested 2 telemetry and 3 sensor rows of data
+Pipeline Logs -- 2026-11-25 19:54:13,770 - pipeline_logger - INFO - Validating Data....
+Pipeline Logs -- 2026-11-25 19:54:13,773 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Pipeline Logs -- 2026-11-25 19:54:13,777 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,777 - pipeline_logger - WARNING - Dataframe is Empty
+Pipeline Logs -- 2026-11-25 19:54:13,777 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Pipeline Logs -- 2026-11-25 19:54:13,779 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,780 - pipeline_logger - WARNING - Dataframe is Empty
+Pipeline Logs -- 2026-11-25 19:54:13,782 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,782 - pipeline_logger - WARNING - Dataframe is Empty
+Pipeline Logs -- 2026-11-25 19:54:13,786 - pipeline_logger - INFO - Validation complete: 1 rows passed validation, 1 failed rows recorded
+Pipeline Logs -- 2026-11-25 19:54:13,790 - pipeline_logger - INFO - Ingested 4 telemetry and 3 sensor rows of data
+Pipeline Logs -- 2026-11-25 19:54:13,790 - pipeline_logger - INFO - Validating Data....
+Pipeline Logs -- 2026-11-25 19:54:13,793 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Pipeline Logs -- 2026-11-25 19:54:13,796 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,796 - pipeline_logger - WARNING - Dataframe is Empty
+Pipeline Logs -- 2026-11-25 19:54:13,797 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Pipeline Logs -- 2026-11-25 19:54:13,798 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,800 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,800 - pipeline_logger - WARNING - Dataframe is Empty
+Pipeline Logs -- 2026-11-25 19:54:13,802 - pipeline_logger - INFO - Validation complete: 2 rows passed validation, 2 failed rows recorded
+Pipeline Logs -- 2026-11-25 19:54:13,802 - pipeline_logger - INFO - Transforming Data
+Pipeline Logs -- 2026-11-25 19:54:13,802 - pipeline_logger - INFO - Handling Duplicated Values
+Pipeline Logs -- 2026-11-25 19:54:13,818 - pipeline_logger - WARNING - Reconciliation mismatch: raw=4 vs computed=5 (accepted=1, rejected=2, dups=2, overlap=0)
+Pipeline Logs -- 2026-11-25 19:54:13,818 - pipeline_logger - INFO - Transform & reconciliation summary: {'raw_rows': 4, 'accepted_rows': 1, 'rejected_rows': 2, 'duplicates_removed': 2, 'overlap': 0, 'normal_rows': 1, 'breach_rows': 0}
+Pipeline Logs -- 2026-11-25 19:54:13,833 - pipeline_logger - INFO - Stored outputs to /tmp/tmpfjsh7lrd/curated and SQLite database /tmp/tmpfjsh7lrd/curated/telemetry.db
+Pipeline Logs -- 2026-11-25 19:54:13,837 - pipeline_logger - INFO - Ingested 3 telemetry and 3 sensor rows of data
+Pipeline Logs -- 2026-11-25 19:54:13,837 - pipeline_logger - INFO - Validating Data....
+Pipeline Logs -- 2026-11-25 19:54:13,840 - pipeline_logger - INFO - Verifying Na Values in Required Columns
+Pipeline Logs -- 2026-11-25 19:54:13,842 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,843 - pipeline_logger - WARNING - Dataframe is Empty
+Pipeline Logs -- 2026-11-25 19:54:13,843 - pipeline_logger - INFO - Validating Data Types in Required Columns
+Pipeline Logs -- 2026-11-25 19:54:13,845 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,845 - pipeline_logger - WARNING - Dataframe is Empty
+Pipeline Logs -- 2026-11-25 19:54:13,846 - pipeline_logger - INFO - Adding Dataframe to Rejected Data
+Pipeline Logs -- 2026-11-25 19:54:13,847 - pipeline_logger - WARNING - Dataframe is Empty
+Pipeline Logs -- 2026-11-25 19:54:13,849 - pipeline_logger - INFO - Validation complete: 3 rows passed validation, 0 failed rows recorded
+Pipeline Logs -- 2026-11-25 19:54:13,849 - pipeline_logger - INFO - Transforming Data
+Pipeline Logs -- 2026-11-25 19:54:13,849 - pipeline_logger - INFO - Handling Duplicated Values
+Pipeline Logs -- 2026-11-25 19:54:13,860 - pipeline_logger - INFO - Transform & reconciliation summary: {'raw_rows': 3, 'accepted_rows': 3, 'rejected_rows': 0, 'duplicates_removed': 0, 'overlap': 0, 'normal_rows': 1, 'breach_rows': 2}
+Pipeline Logs -- 2026-11-25 19:54:13,871 - pipeline_logger - INFO - Stored outputs to /tmp/tmpx_qnw1nt/curated and SQLite database /tmp/tmpx_qnw1nt/curated/telemetry.db

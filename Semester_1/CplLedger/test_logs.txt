@@ -1,0 +1,35 @@
+Test Logs -- 2026-11-25 19:20:19,836 - tests_logger - INFO - Testing Database Existence
+Test Logs -- 2026-11-25 19:20:19,838 - tests_logger - INFO - Database Query Test Complete
+Test Logs -- 2026-11-25 19:20:19,839 - tests_logger - INFO - Testing Database Querying....
+Test Logs -- 2026-11-25 19:20:19,851 - tests_logger - INFO - SQL Queries Payload Test Complete
+Test Logs -- 2026-11-25 19:53:48,949 - tests_logger - INFO - Testing Database Existence
+Test Logs -- 2026-11-25 19:53:48,950 - tests_logger - INFO - Database Query Test Complete
+Test Logs -- 2026-11-25 19:53:48,951 - tests_logger - INFO - Testing Database Querying....
+Test Logs -- 2026-11-25 19:53:48,955 - tests_logger - INFO - SQL Queries Payload Test Completed
+Test Logs -- 2026-11-25 19:54:13,694 - tests_logger - INFO - Setting Up Pipeline Testing Class
+Test Logs -- 2026-11-25 19:54:13,732 - tests_logger - INFO - Test 1 Completed
+Test Logs -- 2026-11-25 19:54:13,732 - tests_logger - INFO - Tearing Down Pipeline Test Class
+Test Logs -- 2026-11-25 19:54:13,732 - tests_logger - INFO - Setting Up Pipeline Testing Class
+Test Logs -- 2026-11-25 19:54:13,767 - tests_logger - INFO - Test 2 Completed
+Test Logs -- 2026-11-25 19:54:13,768 - tests_logger - INFO - Tearing Down Pipeline Test Class
+Test Logs -- 2026-11-25 19:54:13,768 - tests_logger - INFO - Setting Up Pipeline Testing Class
+Test Logs -- 2026-11-25 19:54:13,787 - tests_logger - INFO - Test 3 Completed
+Test Logs -- 2026-11-25 19:54:13,787 - tests_logger - INFO - Tearing Down Pipeline Test Class
+Test Logs -- 2026-11-25 19:54:13,787 - tests_logger - INFO - Setting Up Pipeline Testing Class
+Test Logs -- 2026-11-25 19:54:13,834 - tests_logger - ERROR - Error while Conducting Test 4: 0 != 1
+Test Logs -- 2026-11-25 19:54:13,834 - tests_logger - INFO - Test 4 Completed
+Test Logs -- 2026-11-25 19:54:13,834 - tests_logger - INFO - Tearing Down Pipeline Test Class
+Test Logs -- 2026-11-25 19:54:13,835 - tests_logger - INFO - Setting Up Pipeline Testing Class
+Test Logs -- 2026-11-25 19:54:13,873 - tests_logger - INFO - Test 5 Completed
+Test Logs -- 2026-11-25 19:54:13,873 - tests_logger - INFO - Tearing Down Pipeline Test Class
+Test Logs -- 2026-11-25 19:54:40,081 - tests_logger - INFO - Testing Generator Timing Comparison Across Dataset Sizes
+Test Logs -- 2026-11-25 19:54:40,083 - tests_logger - INFO - Batch size=100 -> total_rows=103, elapsed=0.00161s
+Test Logs -- 2026-11-25 19:54:40,089 - tests_logger - INFO - Batch size=400 -> total_rows=405, elapsed=0.00448s
+Test Logs -- 2026-11-25 19:54:40,118 - tests_logger - INFO - Batch size=2000 -> total_rows=2002, elapsed=0.02195s
+Test Logs -- 2026-11-25 19:54:40,118 - tests_logger - INFO - Generator Timing Comparison Complete
+Test Logs -- 2026-11-25 19:54:40,118 - tests_logger - INFO - Testing Seed Reproducibility and Hourly Bucket Aggregation
+Test Logs -- 2026-11-25 19:54:40,131 - tests_logger - INFO - Reproducibility and hourly bucketing verified across 254 timestamped rows and 38 buckets
+Test Logs -- 2026-11-25 19:54:40,131 - tests_logger - INFO - Reproducibility and Hourly Bucket Test Complete
+Test Logs -- 2026-11-25 19:54:40,132 - tests_logger - INFO - Testing Seeded Telemetry Generation and Bounds
+Test Logs -- 2026-11-25 19:54:40,138 - tests_logger - INFO - Seeded generation verified: raw_rows=405, injected_breaches=55
+Test Logs -- 2026-11-25 19:54:40,139 - tests_logger - INFO - Seeded Generation Test Complete
